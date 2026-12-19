@@ -1,12 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Martino Saraceno — M.Sc. Mechatronics & Robotics (PoliMi), Visiting Researcher at UC San Diego. Dynamical systems, physics simulation, and nonlinear control." />
   <title>Martino Saraceno</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Martino Saraceno</h1>
-  <p>Mechatronics &amp; Robotics — Dynamical Systems, Simulation &amp; Control.</p>
+  <div class="page">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        Milan &middot; San Diego &middot; Open to Paris (Fall 2027)
+      </div>
+      <h1>Martino Saraceno</h1>
+      <p class="bio">
+        M.Sc. in Mechatronics &amp; Robotics at <strong>Politecnico di Milano</strong>,
+        exchange semester at <strong>&Eacute;cole Centrale de Lyon</strong>,
+        and visiting researcher at <strong>UC San Diego (Serra Lab)</strong>.
+        Working on dynamical systems, multiscale physics simulation, and nonlinear control.
+      </p>
+      <nav class="nav-links" aria-label="Contact and links">
+        <a href="mailto:martino.saraceno@mail.polimi.it">Email &nearr;</a>
+        <a href="https://www.linkedin.com/in/m-saraceno" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+        <a href="https://github.com/martinosaraceno" target="_blank" rel="noopener">GitHub &nearr;</a>
+        <!-- Uncomment once you copy your PDF into assets/CV_Martino_Saraceno.pdf -->
+        <!-- <a href="assets/CV_Martino_Saraceno.pdf" target="_blank" rel="noopener">CV (PDF) &nearr;</a> -->
+      </nav>
+    </header>
+
+    <!-- ==================== MAIN ==================== -->
+    <main>
+
+      <!-- FEATURED WORK (3 HERO PROJECTS) -->
+      <section class="section" id="featured">
+        <h2 class="section-title">Featured Research &amp; Engineering</h2>
+
+        <article class="hero-item" data-project="ucsd" tabindex="0" role="button" aria-label="Open details for Multiscale Fluid Transport & Swimmer Clustering">
+          <div class="media-frame">
+            <video src="assets/ocean_box3d.mp4" poster="assets/ocean_box3d.png" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <div class="item-body">
+            <div class="meta-row">
+              <span class="meta-tag">UC San Diego &middot; Serra Lab</span>
+              <span class="meta-year">2026–2027</span>
+            </div>
+            <h3>Multiscale Fluid Transport &amp; Swimmer Clustering</h3>
+            <p>
+              M.Sc. thesis connecting microscale swimmer orientation dynamics (&mu;m) to submesoscale ocean fronts (km) through nonlinear dynamical systems theory, reduced-order modeling, and Lagrangian Coherent Structures.
+            </p>
+            <span class="more-link">View details &amp; simulations &rarr;</span>
+          </div>
+        </article>
+
+        <article class="hero-item" data-project="crazyflie" tabindex="0" role="button" aria-label="Open details for Crazyflie 2.1 System Identification">
+          <div class="media-frame media-light">
+            <img src="assets/crazyflie_s15.png" alt="Crazyflie roll and pitch torque residuals explained by aerodynamic coupling" loading="lazy" />
+          </div>
+          <div class="item-body">
+            <div class="meta-row">
+              <span class="meta-tag">Laboratoire Amp&egrave;re (CNRS) &middot; &Eacute;cole Centrale de Lyon</span>
+              <span class="meta-year">2026</span>
+            </div>
+            <h3>Crazyflie 2.1 — Nonlinear System Identification</h3>
+            <p>
+              Validated and improved a 6-DoF nano-quadrotor model on benchmark and custom laboratory flight data, cutting roll/pitch torque residuals by 23–46% and isolating motor-actuation dynamics as the primary source of open-loop drift.
+            </p>
+            <span class="more-link">View plots &amp; results &rarr;</span>
+          </div>
+        </article>
+
+        <article class="hero-item" data-project="smartboa" tabindex="0" role="button" aria-label="Open details for SMARTBOA Marine Sensing Prototype">
+          <div class="media-frame">
+            <img src="assets/smartboa_1.jpg" alt="SMARTBOA waterproof marine sensing prototype" loading="lazy" />
+          </div>
+          <div class="item-body">
+            <div class="meta-row">
+              <span class="meta-tag">Politecnico di Milano &middot; Project M.A.R.E.</span>
+              <span class="meta-year">2025</span>
+            </div>
+            <h3>SMARTBOA — Low-Cost Marine Sensing Prototype</h3>
+            <p>
+              Co-led a 3-student team to build and deploy a towed underwater sensing prototype in Greece in 2 months on a &euro;1.5k budget (watertight to 10 m), paired with a live interactive georeferenced water-quality map.
+            </p>
+            <span class="more-link">Explore live Zakynthos map &rarr;</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- SELECTED ENGINEERING & CONTROL (3 COMPACT CARDS) -->
+      <section class="section" id="projects">
+        <h2 class="section-title">Selected Engineering &amp; Control Projects</h2>
+
+        <div class="compact-grid">
+          <article class="compact-item" data-project="ocp" tabindex="0" role="button" aria-label="Open details for Nonlinear Optimal Control, LQR & EKF">
+            <div class="media-frame compact-media media-light">
+              <video src="assets/ocp_direct.mp4" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+            <h3>Nonlinear Optimal Control, LQR &amp; EKF</h3>
+            <p>
+              Indirect and direct trajectory optimization with hard obstacle constraints, LQR tracking, and online EKF state &amp; friction estimation.
+            </p>
+            <span class="more-link">Details &rarr;</span>
+          </article>
+
+          <article class="compact-item" data-project="av" tabindex="0" role="button" aria-label="Open details for ROS2 SLAM, Scalable A* & Pure Pursuit">
+            <div class="media-frame compact-media media-light">
+              <img src="assets/av_fig_8.png" alt="Scalable A* exploration heatmap on 300x300 map" loading="lazy" />
+            </div>
+            <h3>ROS2 SLAM, Scalable A* &amp; Pure Pursuit</h3>
+            <p>
+              TurtleBot3 mapping in Gazebo, memory-efficient A* (&minus;70.6% runtime), and curvature-adaptive Pure Pursuit control.
+            </p>
+            <span class="more-link">Details &rarr;</span>
+          </article>
+
+          <article class="compact-item" data-project="fish" tabindex="0" role="button" aria-label="Open details for Bioinspired Robotic Fish">
+            <div class="media-frame compact-media media-light">
+              <img src="assets/fish_s1.png" alt="Translucent CAD cutaway of carangiform robotic fish" loading="lazy" />
+            </div>
+            <h3>Bioinspired Robotic Fish</h3>
+            <p>
+              Team design of a carangiform robotic fish: mechanical architecture, waterproofing, actuator sizing, and dual-core electronics.
+            </p>
+            <span class="more-link">Details &rarr;</span>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <span>Martino Saraceno</span>
+      <span>Milan &middot; San Diego &middot; Paris</span>
+    </footer>
+
+  </div>
+
+  <!-- ==================== DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
