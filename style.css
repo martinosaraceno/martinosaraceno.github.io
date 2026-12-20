@@ -369,6 +369,63 @@ body {
   gap: 16px;
 }
 
+.modal-section-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.modal-step-text {
+  font-size: 0.93rem;
+  color: #cbd5e1;
+  line-height: 1.65;
+  margin-bottom: 12px;
+}
+
+.eq-block {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  color: #f8fafc;
+  overflow-x: auto;
+}
+
+.eq-katex {
+  font-size: 1.02rem;
+  color: #f8fafc;
+}
+
+.eq-katex .katex-display {
+  margin: 0.4em 0;
+  text-align: left;
+}
+
+.eq-legend {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--hairline);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.modal-media-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.modal-media-pair .modal-figure img,
+.modal-media-pair .modal-figure video {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 .modal-figure {
   background: #0b0d12;
   border: 1px solid var(--hairline);
@@ -379,6 +436,12 @@ body {
 .modal-figure.light-bg {
   background: #ffffff;
   padding: 10px;
+}
+
+.modal-figure.compact {
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .modal-figure img,
@@ -463,6 +526,10 @@ body {
   .modal {
     padding: 22px 18px;
     border-radius: 18px;
+  }
+
+  .modal-media-pair {
+    grid-template-columns: 1fr;
   }
 
   .map-frame {

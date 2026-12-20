@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Martino Saraceno — M.Sc. Mechatronics & Robotics (PoliMi), Visiting Researcher at UC San Diego. Dynamical systems, physics simulation, and nonlinear control." />
   <title>Martino Saraceno</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -14,19 +16,19 @@
     <header class="site-header">
       <div class="status-pill">
         <span class="status-dot"></span>
-        Milan &middot; San Diego &middot; Open to Paris (Fall 2027)
+        Rome &middot; Milan &middot; San Diego
       </div>
       <h1>Martino Saraceno</h1>
       <p class="bio">
         M.Sc. in Mechatronics &amp; Robotics at <strong>Politecnico di Milano</strong>,
         exchange semester at <strong>&Eacute;cole Centrale de Lyon</strong>,
-        and visiting researcher at <strong>UC San Diego (Serra Lab)</strong>.
+        and visiting researcher in the <strong>Mattia Serra Group (UC San Diego)</strong>.
         Working on dynamical systems, multiscale physics simulation, and nonlinear control.
       </p>
       <nav class="nav-links" aria-label="Contact and links">
-        <a href="mailto:martino.saraceno@mail.polimi.it">Email &nearr;</a>
-        <a href="https://www.linkedin.com/in/m-saraceno" target="_blank" rel="noopener">LinkedIn &nearr;</a>
-        <a href="https://github.com/martinosaraceno" target="_blank" rel="noopener">GitHub &nearr;</a>
+        <a href="mailto:martino.saraceno@mail.polimi.it">martino.saraceno@mail.polimi.it</a>
+        <a href="https://www.linkedin.com/in/m-saraceno" target="_blank" rel="noopener">linkedin.com/in/m-saraceno &nearr;</a>
+        <a href="https://github.com/martinosaraceno" target="_blank" rel="noopener">github.com/martinosaraceno &nearr;</a>
         <!-- Uncomment once you copy your PDF into assets/CV_Martino_Saraceno.pdf -->
         <!-- <a href="assets/CV_Martino_Saraceno.pdf" target="_blank" rel="noopener">CV (PDF) &nearr;</a> -->
       </nav>
@@ -40,12 +42,12 @@
         <h2 class="section-title">Featured Research &amp; Engineering</h2>
 
         <article class="hero-item" data-project="ucsd" tabindex="0" role="button" aria-label="Open details for Multiscale Fluid Transport & Swimmer Clustering">
-          <div class="media-frame">
-            <video src="assets/ocean_box3d.mp4" poster="assets/ocean_box3d.png" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="media-frame media-light">
+            <video src="assets/sim4_speed_box3d.mp4" poster="assets/sim4_speed_box3d.png" autoplay muted loop playsinline preload="metadata"></video>
           </div>
           <div class="item-body">
             <div class="meta-row">
-              <span class="meta-tag">UC San Diego &middot; Serra Lab</span>
+              <span class="meta-tag">UC San Diego &middot; Mattia Serra Group</span>
               <span class="meta-year">2026–2027</span>
             </div>
             <h3>Multiscale Fluid Transport &amp; Swimmer Clustering</h3>
@@ -58,7 +60,7 @@
 
         <article class="hero-item" data-project="crazyflie" tabindex="0" role="button" aria-label="Open details for Crazyflie 2.1 System Identification">
           <div class="media-frame media-light">
-            <img src="assets/crazyflie_s15.png" alt="Crazyflie roll and pitch torque residuals explained by aerodynamic coupling" loading="lazy" />
+            <img src="assets/crazyflie_hero.png" alt="Crazyflie 2.1 Brushless nano-quadrotor and inertial/body reference frames" loading="lazy" />
           </div>
           <div class="item-body">
             <div class="meta-row">
@@ -67,7 +69,7 @@
             </div>
             <h3>Crazyflie 2.1 — Nonlinear System Identification</h3>
             <p>
-              Validated and improved a 6-DoF nano-quadrotor model on benchmark and custom laboratory flight data, cutting roll/pitch torque residuals by 23–46% and isolating motor-actuation dynamics as the primary source of open-loop drift.
+              Validated and improved a 6-DoF nano-quadrotor model on benchmark and custom laboratory flight data, identifying aerodynamic torque coupling and isolating motor-actuation dynamics as the primary source of open-loop drift.
             </p>
             <span class="more-link">View plots &amp; results &rarr;</span>
           </div>
@@ -98,7 +100,7 @@
         <div class="compact-grid">
           <article class="compact-item" data-project="ocp" tabindex="0" role="button" aria-label="Open details for Nonlinear Optimal Control, LQR & EKF">
             <div class="media-frame compact-media media-light">
-              <video src="assets/ocp_direct.mp4" autoplay muted loop playsinline preload="metadata"></video>
+              <video src="assets/ocp_mintime.mp4" autoplay muted loop playsinline preload="metadata"></video>
             </div>
             <h3>Nonlinear Optimal Control, LQR &amp; EKF</h3>
             <p>
@@ -109,11 +111,11 @@
 
           <article class="compact-item" data-project="av" tabindex="0" role="button" aria-label="Open details for ROS2 SLAM, Scalable A* & Pure Pursuit">
             <div class="media-frame compact-media media-light">
-              <img src="assets/av_fig_8.png" alt="Scalable A* exploration heatmap on 300x300 map" loading="lazy" />
+              <img src="assets/av_slam_astar.png" alt="TurtleBot3 SLAM map with A* exploration heatmap and optimal path" loading="lazy" />
             </div>
             <h3>ROS2 SLAM, Scalable A* &amp; Pure Pursuit</h3>
             <p>
-              TurtleBot3 mapping in Gazebo, memory-efficient A* (&minus;70.6% runtime), and curvature-adaptive Pure Pursuit control.
+              TurtleBot3 mapping in Gazebo, efficient A* path planning, and curvature-adaptive Pure Pursuit control.
             </p>
             <span class="more-link">Details &rarr;</span>
           </article>
@@ -124,7 +126,7 @@
             </div>
             <h3>Bioinspired Robotic Fish</h3>
             <p>
-              Team design of a carangiform robotic fish: mechanical architecture, waterproofing, actuator sizing, and dual-core electronics.
+              Team design of a carangiform robotic fish: mechanical architecture, waterproofing, actuator sizing, and electronics design.
             </p>
             <span class="more-link">Details &rarr;</span>
           </article>
@@ -136,7 +138,7 @@
     <!-- ==================== FOOTER ==================== -->
     <footer class="site-footer">
       <span>Martino Saraceno</span>
-      <span>Milan &middot; San Diego &middot; Paris</span>
+      <span>Rome &middot; Milan &middot; San Diego</span>
     </footer>
 
   </div>
